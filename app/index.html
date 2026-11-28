@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomeLedger — Household Budget</title>
+<meta name="description" content="HomeLedger: a household budget site for the Rivera family — plan the month, track every expense, and watch savings goals grow. Runs entirely offline.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/">HomeLedger</a>
+  <nav aria-label="Sections">
+    <a href="#/" data-nav="dashboard">Dashboard</a>
+    <a href="#/planner" data-nav="planner">Budget planner</a>
+    <a href="#/expenses" data-nav="expenses">Expenses</a>
+    <a href="#/goals" data-nav="goals">Savings goals</a>
+    <a href="#/reports" data-nav="reports">Reports</a>
+  </nav>
+  <span class="month-badge">November 2026</span>
+</header>
+<main id="app"></main>
+<footer>
+  <p>HomeLedger — the Rivera household budget. All figures are the household's own, stored only in this browser. No account, no network, no tracking.</p>
+  <p><a href="#/reports">How the numbers are worked out</a> · <a href="#/planner">The 50/30/20 guide</a></p>
+</footer>
+</body>
+</html>
